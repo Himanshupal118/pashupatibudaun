@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://himanshupal118.github.io/pashupatibudaun/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://himanshupal118.github.io/pashupatibudaun/" />
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://himanshupal118.github.io/pashupatibudaun/" />
+    <image:image>
+      <image:loc>https://himanshupal118.github.io/pashupatibudaun/assets/hero-pitless-weighbridge.jpg</image:loc>
+      <image:title>Heavy-Duty Pitless Electronic Weighbridge — Pashupati Enterprises, Budaun</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himanshupal118.github.io/pashupatibudaun/assets/pe_loadcell_qsd_closeup.webp</image:loc>
+      <image:title>Model QSD 30 Ton Digital Load Cell — Pashupati Enterprises</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himanshupal118.github.io/pashupatibudaun/assets/real_pe_blue.webp</image:loc>
+      <image:title>Pashupati Enterprises Actual UP Pitless Weighbridge Installation</image:title>
+    </image:image>
+  </url>
+</urlset>

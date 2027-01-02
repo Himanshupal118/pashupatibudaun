@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://himanshupal118.github.io/pashupatibudaun/sitemap.xml

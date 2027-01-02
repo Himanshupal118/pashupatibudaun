@@ -1,0 +1,17 @@
+{
+  "name": "Pashupati Enterprises — Weighbridges & Digital Load Cells",
+  "short_name": "Pashupati WB",
+  "description": "Govt. of UP Lic. UP/181527119RD002 — 30T–200T Electronic Weighbridges, Model QSD 30T Load Cells & 1 mg–5T Scales.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b1f3a",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "assets/pe_logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
